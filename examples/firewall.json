@@ -1,0 +1,1 @@
+{"rules":[{"direction":"inbound","action":"allow","source":"0.0.0.0/0","protocol":"tcp","ports":[22,80,[8000,8100]]},{"direction":"inbound","action":"allow","source":"2001:db8::/32","protocol":"tcp","ports":[22]}]}
